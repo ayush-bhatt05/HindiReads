@@ -1,0 +1,47 @@
+[
+  {"_id":1,"title":"Business Sutra","author":"Devdutt Pattanaik","category":"business","coverImage":"/books/godaan.jpg"},
+  {"_id":2,"title":"Corporate Chanakya","author":"Radhakrishnan Pillai","category":"business","coverImage":"/books/gaban.jpg"},
+  {"_id":3,"title":"Rich Dad Poor Dad","author":"Robert T. Kiyosaki","category":"business","coverImage":"/books/nirmala.jpg"},
+  {"_id":4,"title":"Think and Grow Rich","author":"Napoleon Hill","category":"business","coverImage":"/books/sevasadan.jpg"},
+  {"_id":5,"title":"The Psychology of Money","author":"Morgan Housel","category":"business","coverImage":"/books/dracula.jpg"},
+
+  {"_id":6,"title":"Godaan","author":"Munshi Premchand","category":"fiction","coverImage":"/books/godaan.jpg"},
+  {"_id":7,"title":"Gaban","author":"Munshi Premchand","category":"fiction","coverImage":"/books/gaban.jpg"},
+  {"_id":8,"title":"Nirmala","author":"Munshi Premchand","category":"fiction","coverImage":"/books/nirmala.jpg"},
+  {"_id":9,"title":"Sevasadan","author":"Munshi Premchand","category":"fiction","coverImage":"/books/sevasadan.jpg"},
+  {"_id":10,"title":"Gunahon Ka Devta","author":"Dharamvir Bharati","category":"fiction","coverImage":"/books/dracula.jpg"},
+
+  {"_id":11,"title":"Dracula","author":"Bram Stoker","category":"horror","coverImage":"/books/godaan.jpg"},
+  {"_id":12,"title":"Frankenstein","author":"Mary Shelley","category":"horror","coverImage":"/books/gaban.jpg"},
+  {"_id":13,"title":"Vetal Pachisi","author":"Folktale","category":"horror","coverImage":"/books/nirmala.jpg"},
+  {"_id":14,"title":"Bhootnath","author":"Devaki Nandan Khatri","category":"horror","coverImage":"/books/sevasadan.jpg"},
+  {"_id":15,"title":"Night of the Cremation Ground","author":"HindiReads Editor","category":"horror","coverImage":"/books/dracula.jpg"},
+
+  {"_id":16,"title":"Chandrakanta Santati","author":"Devaki Nandan Khatri","category":"adventure","coverImage":"/books/godaan.jpg"},
+  {"_id":17,"title":"Adventures of Sinbad","author":"Folktale","category":"adventure","coverImage":"/books/gaban.jpg"},
+  {"_id":18,"title":"Robinson Crusoe","author":"Daniel Defoe","category":"adventure","coverImage":"/books/nirmala.jpg"},
+  {"_id":19,"title":"Around the World in 80 Days","author":"Jules Verne","category":"adventure","coverImage":"/books/sevasadan.jpg"},
+  {"_id":20,"title":"Gulliver Travels","author":"Jonathan Swift","category":"adventure","coverImage":"/books/dracula.jpg"},
+
+  {"_id":21,"title":"Devdas","author":"Sarat Chandra Chattopadhyay","category":"romance","coverImage":"/books/godaan.jpg"},
+  {"_id":22,"title":"Parineeta","author":"Sarat Chandra Chattopadhyay","category":"romance","coverImage":"/books/gaban.jpg"},
+  {"_id":23,"title":"Gunahon Ka Devta","author":"Dharamvir Bharati","category":"romance","coverImage":"/books/nirmala.jpg"},
+  {"_id":24,"title":"Premashram","author":"Munshi Premchand","category":"romance","coverImage":"/books/sevasadan.jpg"},
+  {"_id":25,"title":"Usne Kaha Tha","author":"Chandradhar Sharma Guleri","category":"romance","coverImage":"/books/dracula.jpg"},
+
+  {"_id":26,"title":"A Brief History of Time","author":"Stephen Hawking","category":"science","coverImage":"/books/godaan.jpg"},
+  {"_id":27,"title":"Universe","author":"Carl Sagan","category":"science","coverImage":"/books/gaban.jpg"},
+  {"_id":28,"title":"Cosmos","author":"Carl Sagan","category":"science","coverImage":"/books/nirmala.jpg"},
+
+  {"_id":29,"title":"You Can Win","author":"Shiv Khera","category":"self-help","coverImage":"/books/godaan.jpg"},
+  {"_id":30,"title":"How to Win Friends and Influence People","author":"Dale Carnegie","category":"self-help","coverImage":"/books/gaban.jpg"},
+  {"_id":31,"title":"Atomic Habits","author":"James Clear","category":"self-help","coverImage":"/books/nirmala.jpg"},
+  {"_id":32,"title":"Ikigai","author":"Hector Garcia","category":"self-help","coverImage":"/books/sevasadan.jpg"},
+  {"_id":33,"title":"The Secret","author":"Rhonda Byrne","category":"self-help","coverImage":"/books/dracula.jpg"},
+
+  {"_id":34,"title":"Wings of Fire","author":"A.P.J. Abdul Kalam","category":"biography","coverImage":"/books/godaan.jpg"},
+  {"_id":35,"title":"The Story of My Experiments with Truth","author":"Mahatma Gandhi","category":"biography","coverImage":"/books/gaban.jpg"},
+  {"_id":36,"title":"Swami Vivekananda","author":"Romain Rolland","category":"biography","coverImage":"/books/nirmala.jpg"},
+  {"_id":37,"title":"Dr. Ambedkar Life and Mission","author":"Dhananjay Keer","category":"biography","coverImage":"/books/sevasadan.jpg"},
+  {"_id":38,"title":"Bhagat Singh","author":"Chaman Lal","category":"biography","coverImage":"/books/dracula.jpg"}
+]

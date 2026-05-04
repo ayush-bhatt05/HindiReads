@@ -1,0 +1,1 @@
+Dark mode stuck? 1. F12 browser console on http://localhost:5173. 2. Type: localStorage.clear() Enter. 3. Refresh page. Defaults to light. Toggle moon/sun icon Navbar to switch. Code correct: ThemeContext toggles 'dark' class on html, localStorage, Tailwind works.
